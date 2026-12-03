@@ -154,4 +154,5 @@ If you use this repository, please cite the associated article and this archive
 
 ## License
 
-Released under CC-BY 4.0. See `LICENSE`.
+Analysis code in this repository is released under the MIT License (see
+`LICENSE`). The archived data record on Zenodo is released under CC-BY 4.0.
